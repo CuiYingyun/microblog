@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>💭 Issues Blog on Cui.Yingyun</title><link>https://www.cuiyingyun.com/</link><description>Recent content in 💭 Issues Blog on Cui.Yingyun</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>© 2025 Cui.Yingyun</copyright><lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.cuiyingyun.com/index.xml" rel="self" type="application/rss+xml"/><item><title>2026/12/10 人种差异</title><link>https://www.cuiyingyun.com/posts/20261210-%E4%BA%BA%E7%A7%8D%E5%B7%AE%E5%BC%82/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.cuiyingyun.com/posts/20261210-%E4%BA%BA%E7%A7%8D%E5%B7%AE%E5%BC%82/</guid><description>&lt;h3 id="人还是那个人变的是我们的期待" class="relative group">人还是那个人，变的是我们的期待 &lt;/h3>&lt;p>看到社会新闻时，我常常在想：同一件事，为什么有人愤怒，有人却觉得正常？
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>💭 Issues Blog on Cui.Yingyun</title><link>https://www.cuiyingyun.com/</link><description>Recent content in 💭 Issues Blog on Cui.Yingyun</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>© 2025 Cui.Yingyun</copyright><lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.cuiyingyun.com/index.xml" rel="self" type="application/rss+xml"/><item><title>2026/12/10 最朴素的归纳偏置</title><link>https://www.cuiyingyun.com/posts/20261210-%E6%9C%80%E6%9C%B4%E7%B4%A0%E7%9A%84%E5%BD%92%E7%BA%B3%E5%81%8F%E7%BD%AE/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.cuiyingyun.com/posts/20261210-%E6%9C%80%E6%9C%B4%E7%B4%A0%E7%9A%84%E5%BD%92%E7%BA%B3%E5%81%8F%E7%BD%AE/</guid><description>&lt;p>超大规模参数的模型在超大规模的数据集上训练，这是最朴素的归纳偏置。
+唯一能够约束它的是对用户跟产品的理解。&lt;/p></description></item><item><title>2026/12/10 人种差异</title><link>https://www.cuiyingyun.com/posts/20261210-%E4%BA%BA%E7%A7%8D%E5%B7%AE%E5%BC%82/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.cuiyingyun.com/posts/20261210-%E4%BA%BA%E7%A7%8D%E5%B7%AE%E5%BC%82/</guid><description>&lt;h3 id="人还是那个人变的是我们的期待" class="relative group">人还是那个人，变的是我们的期待 &lt;/h3>&lt;p>看到社会新闻时，我常常在想：同一件事，为什么有人愤怒，有人却觉得正常？
 情绪的一个重要来源，是我们对生活环境和所属群体的期待。我们用心里“社会应该是什么样”的标准衡量现实。期待越高，看到现实与之不符时，就越容易愤怒。&lt;/p>
 &lt;p>而这种期待，往往带有进步的意味。过去觉得可以忍受的事情，今天无法接受了，因为我们开始要求更公平、更有尊严的生活。&lt;/p>
 &lt;p>所以，&lt;strong>人还是那个人，变的是期待和判断标准。&lt;/strong> 人这几万年来的底层本性，并没有发生根本性的改变。但环境会影响哪些倾向被激发，哪些行为成为习惯。&lt;/p>
@@ -67,17 +68,4 @@
 &lt;p>知识的获取，更多是在 pre-training 阶段完成定型；而知识的应用，则更多是在 post-training 阶段完成定型。&lt;/p>
 &lt;p>学习大模型的训练过程，总能给我一些启发，并反过来滋养我自身的学习。&lt;/p></description></item><item><title>2026/06/24 SFT vs RL</title><link>https://www.cuiyingyun.com/posts/20260624-sft-vs-rl/</link><pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate><guid>https://www.cuiyingyun.com/posts/20260624-sft-vs-rl/</guid><description>&lt;p>SFT 学到的更多是一种招式、一套套路，或一种固定模式下的行为；而这种行为模式通常属于较短链路。&lt;/p>
 &lt;p>但 RL 能够学习更长链路中的思考逻辑，二者在本质上存在差异。它能够在长链路中，面对不断出现的新局面和不同类型的问题时，学习如何进行综合思考。因此，RL 是建立在 SFT 之上的、更高一层的训练逻辑。&lt;/p>
-&lt;p>人类在学习过程中，也会试图总结出所谓的运行规律，或者所谓的哲学。它本质上是在长链路及其奖励机制下，尝试提炼出一种高度浓缩的规律。&lt;/p></description></item><item><title>2026/06/15 human value</title><link>https://www.cuiyingyun.com/posts/20260615-human-value/</link><pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate><guid>https://www.cuiyingyun.com/posts/20260615-human-value/</guid><description>&lt;blockquote>
-&lt;p>An area of human comparative advantage, for now, is research taste and judgment, including choosing which problems matter, which results to trust, and when an approach is a dead end.
-—— &lt;a href="https://www.anthropic.com/institute/recursive-self-improvement" target="_blank" rel="noreferrer">When AI builds it self&lt;/a> by Anthropic&lt;/p>&lt;/blockquote>
-&lt;p>截至 2026 年 6 月，所有编码任务，乃至一切基于电脑操作的工作，都已经可以完整地由“Agent + 模型”的组合来完成，而且其表现必然优于人类。&lt;/p>
-&lt;p>Agent 对效率的提升毋庸置疑，而这里的演进趋势也已经非常明确：&lt;/p>
-&lt;ol>
-&lt;li>从最初由人主导，驱使 Agent 执行任务；&lt;/li>
-&lt;li>转变为人与 Agent 共同主导，协同研究问题；&lt;/li>
-&lt;li>甚至更进一步，演变为由 Agent 主导、人类辅助，去研究复杂问题。&lt;/li>
-&lt;/ol>
-&lt;p>这是一个必然趋势。这也必然会带来 Agent 结构上的变化：它将从原先“简单 Loop 结构 + Tool Calling”的形态，转向多 Agent Research，以及模型自身能力的持续增强。&lt;/p>
-&lt;p>而这种模型能力的提升，应该源于对 Hack 类任务的研究。模型在 RL阶段，对这类复杂任务研究得越深入，就越有可能习得这种所谓的研究能力。我猜测，&lt;strong>漏洞挖掘&lt;/strong>会是一个非常好的信号。&lt;/p>
-&lt;p>因为这需要超长的对话窗口，使模型能够在其中进行多轮实验，并据此完成阶段性总结、信息调查，再继续推进后续总结。&lt;/p>
-&lt;p>这种模式与漏洞挖掘的过程非常相似。既然人类已经积累了大量与漏洞挖掘相关的补丁经验，完全可以用这些补丁作为 Reward 信号。&lt;/p></description></item></channel></rss>
+&lt;p>人类在学习过程中，也会试图总结出所谓的运行规律，或者所谓的哲学。它本质上是在长链路及其奖励机制下，尝试提炼出一种高度浓缩的规律。&lt;/p></description></item></channel></rss>
